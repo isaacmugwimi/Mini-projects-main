@@ -1,0 +1,20 @@
+let intervalID = setInterval(callbackFunction, delayInMilliseconds);
+// 🔍 Explanation:
+// callbackFunction: The function you want to run repeatedly.
+
+// delayInMilliseconds: The time interval (in ms) between executions.
+
+// 1000 ms = 1 second
+
+// intervalID: A unique ID returned by setInterval() so you can stop it later using clearInterval().
+
+
+Math.min(totalAvailable, totalRequested)
+// Makes it clear:
+
+// “Return the smaller between what I have and what I need.”
+
+// But again, the result is the same either way — no difference in behavior.
+
+ includes() ///in JavaScript means:
+// “Check if an array contains a specific value.”

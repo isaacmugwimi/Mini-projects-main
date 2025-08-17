@@ -1,0 +1,75 @@
+body{
+    background: linear-gradient(135deg,#4C2ABB, #7F92EE);
+    /* background-repeat: no-repeat; */
+    height: 100vh;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    
+}
+.main-section{
+    width: 100%;
+    padding: 150px;
+}
+.main-section h1{
+    color: white;
+    font-size: 59px;
+    font-weight: 1000;
+    letter-spacing: 2px;
+}
+
+.main-section .h1-age{
+    color: #FEF466;
+    margin-top: -40px;
+}
+
+.calc-section{
+    width: 450px;
+    height: fit-content;
+    background-color: rgba(255, 255, 255, 0.284);
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+}
+
+.calc-section input{
+    height: 25px;
+    width: 100%;
+    padding: 8px 20px;
+    font-size: 17px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+}
+
+/* .calc-section input::-webkit-calender-picker-indicator{
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: auto;
+    position: absolute;
+    background-position: calc(100%-10px);
+    background-size: 30px;
+    cursor: pointer;
+} */
+
+
+.calc-section button{
+    border-radius: 5px;
+    background-color: #FEF466;
+    border: 2px solid   #FEF466;
+    padding-left:  20px;
+    padding-right:  20px;
+    font-size: 17px;
+
+}
+
+.age-paragraph{
+    color: white;
+    font-size: 17px;
+}

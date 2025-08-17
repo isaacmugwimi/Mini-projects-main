@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    
+
+    <section id="quiz-configuration-page">
+      <!-- ***************************quiz configuration container*************************** -->
+      <div class="main-page" >
+        <h2 class="quiz-header">Quiz Configuration</h2>
+        <h3 class="category-header">Select Category</h3>
+
+        <div class="category-section" >
+          <button class="category-btns active">Programming</button>
+          <button class="category-btns">Geography</button>
+          <button class="category-btns">Mathematics</button>
+          <button class="category-btns">Entertainment</button>
+        </div>
+
+        <h3>No. of Questions</h3>
+        <div class="total-questions-section">
+          <button class="total-questions">5</button>
+          <button class="total-questions active">10</button>
+          <button class="total-questions">15</button>
+          <button class="total-questions">20</button>
+          <button class="total-questions">25</button>
+        </div>
+
+        <button class="start-quiz">
+          Start Quiz <img src="images/white-arrow.png" alt="" />
+        </button>
+      </div>
+
+      <!-- *************************** Quiz container **************************** -->
+      <div class="quiz-container" style="display: none">
+        <div class="quiz-app-timer-section">
+          <h3><strong>Quiz Application</strong></h3>
+          <div class="timer">
+            <img src="images/svg-icons/clock.svg" alt="" />
+            <label class="time-duration"><strong>10s</strong></label>
+          </div>
+        </div>
+        <p class="question-part"></p>
+        <div class="answers-section"></div>
+
+        <div class="page-footer">
+          <p class="question-status"></p>
+          <button class="start-quiz next-quiz-btn">
+            Next <img src="images/white-arrow.png" alt="" />
+          </button>
+        </div>
+      </div>
+
+      <div class="quiz-completion-section" style="display: none">
+        <h1 class="emoji-success">
+          <img
+            src="images/quiz-over.png"
+            style="width: 100px; margin-bottom: -20px"
+            alt=""
+          />
+        </h1>
+        <h1>Quiz Completed!✨</h1>
+        <p class="resultText">
+          You answered <strong>6</strong> out of <strong>10</strong> questions
+          correctly. Great Effort!
+        </p>
+        <button class="try-again"><strong>Try Again</strong></button>
+      </div>
+    </section>
+
+    
+    
+    <script src="JavaScript/questions.js"></script>
+    <script src="JavaScript/script.js"></script>
+  </body>
+</html>

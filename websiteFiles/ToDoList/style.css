@@ -1,0 +1,88 @@
+body{
+    background: linear-gradient(90deg, #1E357A, #461965);
+    height: 100vh;
+    /* width: 100%; */
+    
+}
+.toDolist{
+    display: flex;
+    /* background-color: red; */
+    justify-content: center;
+    margin-top: 80px;
+}
+.toDolist .listCard{
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.toDolist .listCard .header{
+    display: flex;
+    align-items: center;
+}
+
+.toDolist .listCard .header h2{
+    margin-right: 10px;
+    color: #24244C;
+}
+.toDolist .listCard .header img{
+    width: 30px;
+}
+
+.toDolist .listCard .input input{
+    padding: 13px 20px;
+    border-radius: 20px;
+    outline: none;
+    border: none;
+    background-color: rgba(128, 128, 128, 0.151);
+    width: 250px;
+    font-size: 15px;
+    /* color: darkblue; */
+    font-weight: 500;
+    letter-spacing: 2px;
+
+}
+
+.toDolist .listCard .input button{
+    padding: 11px 30px;
+    border-radius: 0px 20px 20px 0px;
+    border: none;
+    font-size: 15px;
+    color: white;
+    background-color: #FF532E;
+    margin-left: -40px;
+    cursor: pointer;
+    border: 2px solid #FF532E;
+
+}
+.toDolist .listCard .input button:hover{
+    border: 2px solid darkcyan;
+}
+
+
+.toDolist .listCard .listItem .mainListItem {
+    display: flex;
+    margin-top: 20px;
+    /* background-color: red; */
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toDolist .listCard .listItem .addItem{
+    display: flex;
+    align-items: center;
+}
+
+.toDolist .listCard .listItem .deleteBtn:hover{
+    cursor: pointer;
+}
+.toDolist .listCard .listItem .addItem .uncheckedItem{
+    width: 20px;
+    margin-right: 10px;
+}
+
+.toDolist .listCard .listItem .addItem #checkedItem{
+    margin-left: -30px;
+    display: none;
+    
+}

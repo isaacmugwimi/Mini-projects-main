@@ -1,0 +1,87 @@
+body {
+  background-color: #041e43;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+
+.main-page {
+  /* background-color: #FF532E; */
+  width: 800px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+}
+.main-page .generate {
+  color: white;
+  font-size: 40px;
+}
+
+.main-page .random {
+  color: #008e53;
+  font-size: 40px;
+  border-bottom: 2px solid #008e53;
+  padding-bottom: 10px;
+  width: fit-content;
+  margin-top: -10px;
+}
+.main-page .display{
+    display: flex;
+    align-items: center;
+    width: 480px;
+    border-radius: 5px;
+    padding: 16px;
+    background-color: white;
+    justify-content: space-between;
+
+    
+}
+
+.main-page .display #password {
+  
+  font-size: 18px;
+  letter-spacing: 2px;
+  width: 480px;
+  width: 90%;
+  outline: none;
+  border: none;
+}
+
+.main-page .display .copy {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+.main-page .buttonsBox{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+    width: 480px;
+
+
+}
+.main-page button {
+  /* margin-top: 20px; */
+  width: fit-content;
+  font-size: 19px;
+  padding: 15px;
+  outline: none;
+  border: 1px solid #041e43;
+  border-radius: 8px;
+  color: white;
+  background-color: #008e53;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.main-page button img {
+  width: 15px;
+}
+
+.main-page button:hover {
+  border: 1px solid #ff532e;
+}

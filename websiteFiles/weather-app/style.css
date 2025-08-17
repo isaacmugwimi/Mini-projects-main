@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #222;
+}
+
+.card {
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  width: 90%;
+  max-width: 400px;
+  margin: 100px auto 0;
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
+  color: #fff;
+}
+
+.search-bar {
+  /* background-color: red; */
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search-bar input {
+  padding: 10px 25px;
+  height: 40px;
+  border-radius: 20px;
+  outline: none;
+  border: none;
+  flex: 1;
+  margin-right: 20px;
+  font-size: 16px;
+  letter-spacing: 2px;
+  /* background: #ebfffc;
+    color: #fff; */
+}
+
+.search-bar button {
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  width: 40px;
+  height: 40px;
+}
+
+.search-bar button img {
+  width: 16px;
+}
+
+.details {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.details .col {
+  display: flex;
+  font-weight: 700;
+  font-size: 27px;
+  align-items: center;
+  text-align: start;
+}
+
+.details .col img {
+  width: 30px;
+  height: 30px;
+  margin-right: 15px;
+}
+
+.details .col div :nth-child(2){
+    font-weight: initial;
+    font-size: 19px;
+}
+
+
+.errorDisplay{
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 20px;
+ 
+}
+
+
+@media  (max-width: 450px) {
+  .card {
+    width: 90%;
+    padding: 30px 20px;
+    /* height: 80vh; */
+  }
+
+  .search-bar input {
+    margin-right: 10px;
+    font-size: 14px;
+  }
+
+  /* .details {
+    flex-direction: column;
+    align-items: center;
+  } */
+
+  .details .col {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+  
+  
+}

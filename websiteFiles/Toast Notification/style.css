@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, #00ffff, #bf00ff);
+  width: 100%;
+  padding: 50px 100px;
+  height: 100vh;
+}
+
+.buttons button {
+  width: 200px;
+  padding: 17px;
+  font-size: 17px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  border: 1px solid darkcyan;
+  outline: none;
+  cursor: pointer;
+  background-color: #fbf5df;
+}
+
+.buttons button:hover {
+  background-color: darkcyan;
+  color: #fbf5df;
+  border: 1px solid #fbf5df;
+}
+
+#toast-box {
+  position: absolute;
+  bottom: 40px;
+  right: 0px;
+  display: flex;
+  align-items: flex-end;
+  flex-direction: column-reverse;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.toast {
+  width: 300px;
+  /* height: 200px; */
+  background: #fff;
+  font-weight: 500;
+  margin: 15px 0;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  font-size: 17px;
+  padding: 20px;
+  border-radius: 5px 5px 0px 0px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+
+  /* transform: translateX(100%); */
+  animation: moveleft 0.5s linear forwards;
+}
+
+@keyframes moveleft {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.toast::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  bottom: 0;
+  left: 0;
+  background-color: green;
+  /* border-radius: 5px; */
+  animation: anim 5s linear forwards;
+}
+@keyframes anim {
+  100% {
+    width: 0;
+  }
+}
+
+.toast#btn2::after {
+  background-color: orange;
+}
